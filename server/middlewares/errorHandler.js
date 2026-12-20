@@ -17,6 +17,7 @@ export function errorHandler(err, req, res, _next) {
     status = 400;
   } else if (status === 401 || err.name === 'UnauthorizedError' || err.name === 'InvalidTokenError') {
     status = 401;
+    console.warn('[auth] token rejected:', err.message);
     message = 'Please log in again (missing or invalid access token).';
   }
 

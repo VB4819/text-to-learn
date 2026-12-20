@@ -33,6 +33,7 @@ export function AppAuthProvider({ children }) {
       }}
       // refresh tokens + localStorage keep users logged in across reloads (silent refresh)
       useRefreshTokens
+      useRefreshTokensFallback
       cacheLocation="localstorage"
       onRedirectCallback={(appState) => navigate(appState?.returnTo || '/', { replace: true })}
     >
