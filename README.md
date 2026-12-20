@@ -2,7 +2,7 @@
 
 Type a topic like *"Intro to React Hooks"* and get a complete online course: 3–6 modules, 3–5 lessons each, with learning objectives, explanations, code examples, an embedded YouTube video, quizzes, Hinglish audio narration and PDF export. Courses are saved to your account.
 
-**Live demo:** _add your Vercel URL_ · **API:** _add your Render URL_ · **Video walkthrough:** _add link_
+**Live demo:** https://text-to-learn-kappa-virid.vercel.app · **API:** https://text-to-learn-backend-2fdr.onrender.com/api/health · **Video walkthrough:** _add link_
 
 ## Features
 
